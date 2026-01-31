@@ -1,86 +1,59 @@
-# Phishing Awareness Simulation (Laravel)
+<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
-## 📌 Project Overview
-This project is a **Phishing Awareness Simulation** built using Laravel.
-It demonstrates how phishing attacks work in a **safe and educational way**
-to spread awareness about cyber security threats.
+<p align="center">
+<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+</p>
 
-⚠️ This project is created strictly for **educational and internship purposes**.
+## About Laravel
 
----<img width="577" height="462" alt="Screenshot 2026-01-31 190215" src="https://github.com/user-attachments/assets/26f988d0-99d5-4b37-a368-54d0899effe4" />
+Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
 
-<img width="1019" height="645" alt="Screenshot 2026-01-31 190541" src="https://github.com/user-attachments/assets/cfc40789-3417-4acb-9df8-f5195d59b6f2" />
-<img width="960" height="1080" alt="Screenshot 2026-01-31 190931" src="https://github.com/user-attachments/assets/d3e4ab5b-848c-4edc-9cd4-293543797774" />
-<img width="960" height="1080" alt="Screenshot 2026-01-31 191136" src="https://github.com/user-attachments/assets/3c4c3cb2-294b-401f-aae5-27e4548a59bd" />
-<img width="1920" height="1080" alt="Screenshot 2026-01-31 191635" src="https://github.com/user-attachments/assets/ba985dc0-c72b-44db-9305-ae3b87dea14f" />
-<img width="859" height="604" alt="Screenshot 2026-01-31 191922" src="https://github.com/user-attachments/assets/5331f70b-4ea7-47fb-8e49-710b77dfceb2" />
+- [Simple, fast routing engine](https://laravel.com/docs/routing).
+- [Powerful dependency injection container](https://laravel.com/docs/container).
+- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
+- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
+- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
+- [Robust background job processing](https://laravel.com/docs/queues).
+- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
 
-## 🚀 Features
-- Fake login page simulation
-- Laravel routing and Blade templates
-- Secure password hashing (bcrypt)
-- MySQL database integration
-- Redirection after login attempt
-- Awareness-focused implementation
-<img width="1080" height="664" alt="Screenshot 2026-01-31 221737" src="https://github.com/user-attachments/assets/1f548ede-3537-4b0a-ab90-02d367cddca0" />
-<img width="1080" height="664" alt="Screenshot 2026-01-31 221858" src="https://github.com/user-attachments/assets/2cf47796-5591-4eaf-afa7-6c31ba528892" />
+Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
----
-<img width="1920" height="1080" alt="Screenshot 2026-01-31 202708" src="https://github.com/user-attachments/assets/aa529e64-ff34-4405-bb7f-6c1949209e4f" />
-<img width="1920" height="1080" alt="Screenshot 2026-01-31 203915" src="https://github.com/user-attachments/assets/b35086af-d0eb-4d72-a0b5-44687695eaef" />
+## Learning Laravel
 
-## 🛠 Tech Stack
-- Laravel 12
-- PHP 8.3
-- MySQL
-- Laragon
-- HTML / Blade Templates
+Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
 
----
-<img width="1920" height="1080" alt="Screenshot 2026-01-31 211703" src="https://github.com/user-attachments/assets/affd350f-eaa5-4147-b594-753b0142afc6" />
-<img width="1920" height="1080" alt="Screenshot 2026-01-31 212446" src="https://github.com/user-attachments/assets/80848230-2af1-4cdd-9a24-5a73352d8fbf" />
+If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
 
-## 📂 Project Structure
-phishing-awareness-laravel/
-├── app/
-├── routes/
-│ └── web.php
-├── resources/
-│ └── views/
-│ └── phishing/
-│ └── login.blade.php
-├── database/
-├── .env.example
-└── README.md
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dc86eb23-fc10-4d57-9764-94442e7f9c26" />
+## Laravel Sponsors
 
----
+We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
 
-## ▶️ How to Run This Project
-1. Clone the repository
-2. Setup `.env` file
-3. Run migrations
-4. Start Laravel server
+### Premium Partners
 
-```bash
-php artisan migrate
-php artisan serve
+- **[Vehikl](https://vehikl.com)**
+- **[Tighten Co.](https://tighten.co)**
+- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
+- **[64 Robots](https://64robots.com)**
+- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
+- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
+- **[Redberry](https://redberry.international/laravel-development)**
+- **[Active Logic](https://activelogic.com)**
 
-http://127.0.0.1:8000
-🔐 Security Note
+## Contributing
 
-Passwords are hashed
+Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
 
-No real credentials are stored
+## Code of Conduct
 
-This is NOT a real phishing attack
+In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
 
-🎓 Internship Project
+## Security Vulnerabilities
 
-This project was developed as part of an Internship / Training Program
-to understand phishing attacks and improve cyber security awareness.
+If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
 
-⚠️ Disclaimer
+## License
 
-This project is for learning and awareness only.
-The author is not responsible for any misuse.
+The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
